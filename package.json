@@ -1,0 +1,11 @@
+{
+  "name": "birthday-malavika",
+  "version": "1.0.0",
+  "description": "An interactive birthday webpage for Malavika",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "start": "npx --yes serve@latest -l 8000 .",
+    "deploy": "git add . && git commit -m \"Update\" && git push"
+  }
+}

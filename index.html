@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Malavika 💖</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Dancing+Script:wght@400;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ============ INTRO GATE ============ -->
+    <section id="intro" class="intro-screen">
+        <div class="intro-stars"></div>
+        <div class="floating-balloons">
+            <span class="balloon b1">🎈</span>
+            <span class="balloon b2">🎈</span>
+            <span class="balloon b3">🎈</span>
+            <span class="balloon b4">🎈</span>
+            <span class="balloon b5">🎈</span>
+            <span class="balloon b6">🎈</span>
+        </div>
+        <div class="intro-content">
+            <p class="intro-pre">Today the universe celebrates someone very special.</p>
+            <h1 class="intro-title">
+                <span class="intro-line-1">Happy Birthday</span>
+                <span class="intro-line-2">Malavika</span>
+            </h1>
+            <div class="intro-divider"><span></span><i>✦</i><span></span></div>
+            <p class="intro-sub">Turn your volume up, take a deep breath, and enjoy 🎧 — this is your day.</p>
+            <button id="enterBtn" class="enter-btn">
+                <span>Open Your Surprise</span>
+                <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+        </div>
+    </section>
+
+    <!-- ============ MAIN ============ -->
+    <main id="main" class="hidden">
+
+        <canvas id="particleCanvas"></canvas>
+
+        <!-- Music player -->
+        <div class="music-player" id="musicPlayer">
+            <button id="musicToggle" class="music-btn" aria-label="Toggle music">
+                <svg class="icon-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+                <svg class="icon-pause hidden" viewBox="0 0 24 24"><path fill="currentColor" d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+            </button>
+            <div class="music-info">
+                <div class="music-title">Birthday Vibes 🎶</div>
+                <div class="music-bars">
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+            <audio id="bgMusic" loop>
+                <source src="assets/audio/song.mp3" type="audio/mpeg">
+                <source src="assets/audio/song.wav" type="audio/wav">
+            </audio>
+        </div>
+
+        <!-- Progress bar -->
+        <div class="progress-bar"><div id="progressFill"></div></div>
+
+        <!-- ============ HERO ============ -->
+        <section class="hero chapter">
+            <div class="hero-bg"></div>
+            <div class="hero-content">
+                <div class="chapter-label">— It's Your Day —</div>
+                <p class="hero-greeting">to the most wonderful girl I know</p>
+                <h1 class="hero-title">
+                    <span class="hero-line top">
+                        <span class="word w1">Happy</span>
+                        <span class="word w2">Birthday</span>
+                    </span>
+                    <span class="hero-line bottom">
+                        <span class="word w3">Malavika</span>
+                    </span>
+                </h1>
+                <div class="hero-emoji" aria-hidden="true">
+                    <span>🎂</span><span>🎉</span><span>🎈</span>
+                </div>
+                <p class="hero-tagline">today the world gets a little brighter — because it's your day. ✨</p>
+            </div>
+            <div class="scroll-hint">
+                <span>scroll, slowly</span>
+                <div class="arrow"></div>
+            </div>
+        </section>
+
+        <!-- ============ BIRTHDAY WISH LETTER ============ -->
+        <section class="message-section reveal chapter">
+            <div class="container">
+                <div class="chapter-label">— A Birthday Wish For You —</div>
+                <h2 class="section-title">Just For You, Malavika</h2>
+                <div class="love-card">
+                    <div class="love-card-inner">
+                        <p class="opener">Happy Birthday, my Malavika.</p>
+                        <p class="big-line">Today is <em>all</em> about <em>you</em>.</p>
+                        <p>Today the sun shines a little softer, the world spins a little slower — because somewhere a long time ago, on a day just like this one, the universe gave the world its best gift: <strong>you</strong>.</p>
+                        <p>I hope today feels like the warmest hug. I hope you eat your favorite food, laugh until your cheeks hurt, and wear that smile that lights up every single room you walk into.</p>
+                        <p>I wish you a year filled with little joys and big adventures. A year where every dream you whisper finds a way of coming true. A year where you're loved loudly, treated gently, and celebrated every chance the world gets — starting right now.</p>
+                        <p>You are kind, you are clever, you are beautiful inside and out — and the world is genuinely a better place because Malavika is in it.</p>
+                        <p class="signature">happiest birthday, sunshine 💕</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ SLIDESHOW ============ -->
+        <section class="slideshow-section reveal chapter">
+            <div class="container">
+                <div class="chapter-label">— Memories Of You —</div>
+                <h2 class="section-title">A Slideshow For The Birthday Girl</h2>
+                <p class="section-sub">every photo, a little reminder of how special you are ✨</p>
+
+                <div class="slideshow" id="slideshow">
+                    <button class="slide-nav prev" id="slidePrev" aria-label="Previous"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg></button>
+                    <button class="slide-nav next" id="slideNext" aria-label="Next"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8.59 16.59L10 18l6-6-6-6-1.41 1.41L13.17 12z"/></svg></button>
+                    <div class="slide-track" id="slideTrack"></div>
+
+                    <div class="slide-controls">
+                        <button id="slidePlayPause" class="slide-control-btn" aria-label="Play/Pause slideshow">
+                            <svg class="ss-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                            <svg class="ss-play hidden" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+                        </button>
+                        <div class="slide-counter">
+                            <span id="slideCurrent">1</span><span class="slash">/</span><span id="slideTotal">30</span>
+                        </div>
+                        <div class="slide-dots-wrap">
+                            <div class="slide-dots" id="slideDots"></div>
+                        </div>
+                        <button id="slideFullscreen" class="slide-control-btn" aria-label="Fullscreen">
+                            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <p class="slide-hint">use ← → arrow keys, or swipe on mobile 💫</p>
+            </div>
+        </section>
+
+        <!-- ============ THINGS THAT MAKE HER AMAZING ============ -->
+        <section class="reasons-section reveal chapter">
+            <div class="container">
+                <div class="chapter-label">— What Makes You, You —</div>
+                <h2 class="section-title">Things I Adore About Malavika</h2>
+                <p class="section-sub">an incomplete list, because the full one would never end</p>
+                <div class="reasons-grid">
+                    <div class="reason-card">
+                        <span class="reason-icon">🌸</span>
+                        <span class="num">01</span>
+                        <h3>Your Smile</h3>
+                        <p>It has its own gravity. Rooms get warmer when you walk in.</p>
+                    </div>
+                    <div class="reason-card">
+                        <span class="reason-icon">✨</span>
+                        <span class="num">02</span>
+                        <h3>Your Laugh</h3>
+                        <p>The one that starts small and ends with you covering your face — pure magic.</p>
+                    </div>
+                    <div class="reason-card">
+                        <span class="reason-icon">🌷</span>
+                        <span class="num">03</span>
+                        <h3>Your Kindness</h3>
+                        <p>The way you notice the small things and the small people. It's rare. It's beautiful.</p>
+                    </div>
+                    <div class="reason-card">
+                        <span class="reason-icon">📚</span>
+                        <span class="num">04</span>
+                        <h3>Your Mind</h3>
+                        <p>Sharp, curious, and so much fun to keep up with. You make smart look easy.</p>
+                    </div>
+                    <div class="reason-card">
+                        <span class="reason-icon">⚡</span>
+                        <span class="num">05</span>
+                        <h3>Your Energy</h3>
+                        <p>You light up everything you touch — conversations, plans, even ordinary Tuesdays.</p>
+                    </div>
+                    <div class="reason-card">
+                        <span class="reason-icon">💖</span>
+                        <span class="num">06</span>
+                        <h3>Just You</h3>
+                        <p>Not a single thing about you needs changing. The world should be grateful you exist.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ BIRTHDAY WISHES ============ -->
+        <section class="wishes-section reveal chapter">
+            <div class="container">
+                <div class="chapter-label">— My Wishes For You —</div>
+                <h2 class="section-title">This Year, I Wish You...</h2>
+                <div class="wishes">
+                    <div class="wish"><span class="wish-icon">☀️</span><p>Mornings that feel light, full of soft sunshine and slow coffee.</p></div>
+                    <div class="wish"><span class="wish-icon">😂</span><p>Laughter — the loud, ugly, can't-breathe kind. Lots of it.</p></div>
+                    <div class="wish"><span class="wish-icon">🌍</span><p>New places to wander, new things to try, new stories to tell.</p></div>
+                    <div class="wish"><span class="wish-icon">🍰</span><p>All the cake. Every slice. Calories don't count today (or ever).</p></div>
+                    <div class="wish"><span class="wish-icon">💫</span><p>Dreams that come true — the loud ones <em>and</em> the quiet ones.</p></div>
+                    <div class="wish"><span class="wish-icon">💖</span><p>To feel as loved every day as you do today. Because you are.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CAKE ============ -->
+        <section class="cake-section reveal chapter">
+            <div class="container">
+                <div class="chapter-label">— Make A Wish —</div>
+                <h2 class="section-title">Blow Out The Candles</h2>
+                <p class="section-sub">click each candle, and wish big, Malavika 🕯️</p>
+                <div class="cake-stage">
+                    <div class="cake-glow"></div>
+                    <div class="cake">
+                        <div class="candles-row">
+                            <div class="candle" data-candle="1"><div class="flame"></div><div class="wick"></div></div>
+                            <div class="candle" data-candle="2"><div class="flame"></div><div class="wick"></div></div>
+                            <div class="candle" data-candle="3"><div class="flame"></div><div class="wick"></div></div>
+                        </div>
+                        <div class="tier tier-top">
+                            <div class="drip-row"><span></span><span></span><span></span><span></span><span></span></div>
+                        </div>
+                        <div class="tier tier-mid">
+                            <div class="drip-row"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+                        </div>
+                        <div class="tier tier-bot">
+                            <div class="drip-row"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+                        </div>
+                        <div class="plate"></div>
+                    </div>
+                </div>
+                <p id="wishMessage" class="wish-message hidden">Your wish is on its way to the stars ✨ may it find you, exactly the way you imagined it.</p>
+            </div>
+        </section>
+
+        <!-- ============ BIRTHDAY CARD ============ -->
+        <section class="card-section reveal chapter">
+            <div class="container">
+                <div class="chapter-label">— Open The Card —</div>
+                <h2 class="section-title">A Little Birthday Card</h2>
+                <p class="section-sub">tap to open 💌</p>
+                <div class="bday-card-wrap">
+                    <div class="bday-card" id="bdayCard">
+                        <div class="bday-card-face bday-card-front">
+                            <div class="bday-card-front-inner">
+                                <span class="bday-ribbon">🎀</span>
+                                <h3>To: Malavika</h3>
+                                <p>tap to open</p>
+                            </div>
+                        </div>
+                        <div class="bday-card-face bday-card-back">
+                            <p class="bday-card-msg">
+                                "There are billions of people in this world,<br>
+                                but the world only got <em>one</em> Malavika.<br><br>
+                                Today, and every day, the world is luckier for it.<br><br>
+                                <strong>Happy Birthday, beautiful.</strong> 💖"
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ FINAL ============ -->
+        <section class="final-section reveal chapter">
+            <div class="final-bg-stars"></div>
+            <div class="container">
+                <p class="final-pre">if you read all the way here —</p>
+                <h2 class="final-title">Happy Birthday, Malavika</h2>
+                <p class="final-text">
+                    May this year be your loudest,<br>
+                    your softest, your bravest, your brightest —<br>
+                    and the happiest one yet.
+                </p>
+                <p class="final-signoff">now go celebrate yourself, birthday girl. 💖</p>
+                <div class="hearts-row">
+                    <span>🎂</span><span>🎉</span><span>🎈</span><span>💖</span><span>✨</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox hidden">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <button class="lightbox-nav prev" id="lightboxPrev"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg></button>
+        <div class="lightbox-content">
+            <img id="lightboxImg" src="" alt="">
+            <p id="lightboxQuote" class="lightbox-quote"></p>
+        </div>
+        <button class="lightbox-nav next" id="lightboxNext"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8.59 16.59L10 18l6-6-6-6-1.41 1.41L13.17 12z"/></svg></button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
